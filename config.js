@@ -6,7 +6,7 @@
 const MAP_CONFIG = {
 
   // ── Посещённые страны ─────────────────────────────────────
-  visited: ["RU", "DE", "TR", "AT", "BY", "BW", "VN", "EG", "ZM", "ZW", "ID", "CY", "MX", "MZ", "NA", "PH", "ME", "LK", "ZA"],
+  visited: ["RU", "DE", "TR", "AT", "BY", "BW", "VN", "TH", "EG", "ZM", "ZW", "ID", "CY", "MX", "MZ", "NA", "PH", "ME", "LK", "ZA"],
 
   // ── Посещённые города ─────────────────────────────────────
   cities: [
